@@ -6,7 +6,7 @@
     "evidence": {
       "any_match": false,
       "files_checked": 1,
-      "found_file": "<FIXTURE>/README.md",
+      "found_file": "C:\\Users\\LENOVO\\AppData\\Local\\Temp\\darnit-036-baseline-fixture\\README.md",
       "llm_consultation": {
         "analysis_hints": [
           "Check for project description beyond just the name",
@@ -22,18 +22,18 @@
         "gathered_evidence": {
           "any_match": false,
           "files_checked": 1,
-          "found_file": "<FIXTURE>/README.md",
+          "found_file": "C:\\Users\\LENOVO\\AppData\\Local\\Temp\\darnit-036-baseline-fixture\\README.md",
           "patterns_checked": [
             "heading_with_content",
             "rst_heading_with_content"
           ],
           "relative_path": "README.md",
           "resolved_files": [
-            "<FIXTURE>/README.md"
+            "C:\\Users\\LENOVO\\AppData\\Local\\Temp\\darnit-036-baseline-fixture\\README.md"
           ],
           "results": [
             {
-              "file": "<FIXTURE>/README.md",
+              "file": "C:/Users/LENOVO/AppData/Local/Temp/darnit-036-baseline-fixture/README.md",
               "match_count": 0,
               "matched": false,
               "matches_preview": [],
@@ -41,7 +41,7 @@
               "pattern_name": "heading_with_content"
             },
             {
-              "file": "<FIXTURE>/README.md",
+              "file": "C:/Users/LENOVO/AppData/Local/Temp/darnit-036-baseline-fixture/README.md",
               "match_count": 0,
               "matched": false,
               "matches_preview": [],
@@ -58,11 +58,11 @@
       ],
       "relative_path": "README.md",
       "resolved_files": [
-        "<FIXTURE>/README.md"
+        "C:\\Users\\LENOVO\\AppData\\Local\\Temp\\darnit-036-baseline-fixture\\README.md"
       ],
       "results": [
         {
-          "file": "<FIXTURE>/README.md",
+          "file": "C:/Users/LENOVO/AppData/Local/Temp/darnit-036-baseline-fixture/README.md",
           "match_count": 0,
           "matched": false,
           "matches_preview": [],
@@ -70,7 +70,7 @@
           "pattern_name": "heading_with_content"
         },
         {
-          "file": "<FIXTURE>/README.md",
+          "file": "C:/Users/LENOVO/AppData/Local/Temp/darnit-036-baseline-fixture/README.md",
           "match_count": 0,
           "matched": false,
           "matches_preview": [],
